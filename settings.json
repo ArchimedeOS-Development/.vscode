@@ -1,0 +1,13 @@
+{
+    "git.ignoreLimitWarning": true,
+    "search.exclude": {
+        "**/*.pkg.tar.zst": true,
+        "**/build/**": true,
+        "**/out/**": true
+    },
+    "files.associations": {
+        "PKGBUILD": "shellscript"
+    },
+    "shellcheck.exclude": ["SC2034", "SC2154"],
+    "shellcheck.customArgs": ["-e", "SC2034,SC2154"]
+}
